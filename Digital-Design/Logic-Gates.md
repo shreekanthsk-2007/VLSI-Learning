@@ -2,7 +2,7 @@
 
 
 
-Logic gates are the basic building blocks of digital electronic circuits.
+Logic gates are the fundamental components of VLSI digital design.
 
 
 
