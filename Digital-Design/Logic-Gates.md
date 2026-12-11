@@ -2,7 +2,9 @@
 
 
 
-Logic gates are the fundamental components of VLSI digital design.
+<<<<<<< HEAD
+Logic gates are essential components used in digital circuit design.
+>>>>>>> conflict-demo-b
 
 
 
