@@ -1,12 +1,14 @@
-\# Logic Gates
+\# Logic Gates - Branch B
 
 
 
-Logic gates are the basic building blocks of digital electronic circuits.
+<<<<<<< HEAD
+Logic gates are essential components used in digital circuit design.
+>>>>>>> conflict-demo-b
 
 
 
-\## Types of Logic Gates
+\# Logic Gates - Branch A
 
 
 
