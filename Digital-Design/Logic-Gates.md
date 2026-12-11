@@ -6,7 +6,7 @@ Logic gates are the basic building blocks of digital electronic circuits.
 
 
 
-\## Types of Logic Gates
+\# Logic Gates - Branch A
 
 
 
